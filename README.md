@@ -305,7 +305,8 @@ POST /api/auth/register/
 {
   "username": "alice",
   "email": "alice@example.com",
-  "password": "secure123"
+  "password": "secure123",
+  "role": "USER",
 }
 ```
 
@@ -335,7 +336,7 @@ POST /api/accounts/create/
 Authorization: Bearer <access_token>
 {
   "account_type": "SAVINGS",
-  "initial_deposit": 2000
+  "balance": 2000
 }
 ```
 
